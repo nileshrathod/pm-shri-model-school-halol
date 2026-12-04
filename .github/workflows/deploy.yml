@@ -26,17 +26,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: 'npm'
 
       - name: Install dependencies
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install
-          fi
+        run: npm ci
 
       - name: Run TypeScript typecheck
-        run: npm run typecheck
+        run: npx tsc --noEmit
 
       - name: Build production static site
         run: npm run build
@@ -48,10 +44,16 @@ jobs:
           test -f dist/404.html
           test -f dist/CNAME
           grep -qx "school.krusone.com" dist/CNAME
-          if grep -qE '(src|href)="/(assets|src)/' dist/index.html; then
-            echo "ERROR: Root-absolute asset paths detected in dist/index.html"
+          if grep -qE '(src|href)="/pm-shri-model-school-halol/' dist/index.html; then
+            echo "ERROR: Subpath base found in dist/index.html for custom domain root"
             exit 1
           fi
+          if grep -q 'src="/src/main.tsx"' dist/index.html; then
+            echo "ERROR: Uncompiled /src/main.tsx reference found in dist/index.html"
+            exit 1
+          fi
+          grep -qE 'src="/assets/[^"]+\.js"' dist/index.html
+          grep -qE 'href="/assets/[^"]+\.css"' dist/index.html
           ls -la dist/assets
 
       - name: Configure GitHub Pages

@@ -92,8 +92,8 @@ Because GitHub Pages hosts static files and has no database, **changes made in `
 
 - **Blank page on GitHub Pages or custom domain**:
   1. Verify **Settings → Pages → Source** is set to **GitHub Actions** (not "Deploy from a branch").
-  2. Confirm `vite.config.ts` keeps `base: process.env.VITE_BASE_PATH || './'` so all assets resolve cleanly at both `https://nileshrathod.github.io/pm-shri-model-school-halol/` and `https://school.krusone.com/`.
+  2. Confirm `vite.config.ts` keeps `base: process.env.VITE_BASE_PATH || '/'` for `https://school.krusone.com/` (or set `VITE_BASE_PATH=/pm-shri-model-school-halol/` if temporarily publishing only to the project subpath without a custom domain).
   3. Confirm `public/404.html` and `public/CNAME` are present in `dist/`.
 - **Browser changes disappeared on another phone/computer**: Browser-local edits in `#/admin` stay in that device's `localStorage`. Export `publishedContent.json`, commit it to GitHub, and let Actions redeploy to publish globally.
 - **PDF or image shows placeholder**: Ensure the file is placed under `public/documents/` or `public/uploads/` and committed to GitHub before building, using a relative path without a leading slash (e.g., `documents/notice.pdf`).
-- **Build failed in Actions**: Open the **Actions** tab, click the failed workflow run, and review the `Run TypeScript typecheck`, `Build production static site`, or `Verify build output and asset paths` step log.
+- **Build failed in Actions**: Open the **Actions** tab, click the failed workflow run, and review the `Install dependencies` (`npm ci`), `Run TypeScript typecheck` (`npx tsc --noEmit`), `Build production static site`, or `Verify build output and asset paths` step log.
