@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PM SHRI Model School Halol</title>
+    <script>
+      (function () {
+        var loc = window.location;
+        var pathname = loc.pathname || '/';
+        var repoPrefix = '/pm-shri-model-school-halol';
+        var isGitHubSubpath =
+          loc.hostname.endsWith('.github.io') &&
+          (pathname === repoPrefix || pathname.indexOf(repoPrefix + '/') === 0);
+        var base = isGitHubSubpath ? repoPrefix + '/' : '/';
+        var route = isGitHubSubpath ? pathname.slice(repoPrefix.length) : pathname;
+        if (!route || route === '/') {
+          route = '/';
+        } else if (route.charAt(0) !== '/') {
+          route = '/' + route;
+        }
+        loc.replace(base + '#' + route + (loc.search || ''));
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to PM SHRI Model School Halol...</p>
+  </body>
+</html>

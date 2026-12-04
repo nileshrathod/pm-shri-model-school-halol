@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PM SHRI Model School Halol | પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ</title>
+    <meta
+      name="description"
+      content="Official bilingual (English & Gujarati) static website and content management interface for PM SHRI Model School, Halol, Panchmahal, Gujarat."
+    />
+    <meta property="og:title" content="PM SHRI Model School Halol" />
+    <meta
+      property="og:description"
+      content="Official bilingual (English & Gujarati) website for PM SHRI Model School, Halol, Panchmahal, Gujarat (UDISE: 24170308307)."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var visitorTheme = localStorage.getItem('ms_halol_visitor_theme');
+          var isDark = false;
+          if (visitorTheme === 'dark') {
+            isDark = true;
+          } else if (visitorTheme === 'light') {
+            isDark = false;
+          } else {
+            var adminRaw = localStorage.getItem('ms_halol_site_data_v1');
+            var adminPreset = null;
+            if (adminRaw) {
+              var parsed = JSON.parse(adminRaw);
+              if (parsed && parsed.theme && parsed.theme.preset) {
+                adminPreset = parsed.theme.preset;
+              }
+            }
+            if (adminPreset === 'dark') {
+              isDark = true;
+            } else {
+              isDark =
+                window.matchMedia &&
+                window.matchMedia('(prefers-color-scheme: dark)').matches;
+            }
+          }
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          // Ignore storage errors
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width:640px;margin:48px auto;padding:24px;font-family:sans-serif;border:1px solid #d6d3d1;border-radius:8px;">
+        <h1>PM SHRI Model School, Halol | પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ</h1>
+        <p>JavaScript is required to view this interactive bilingual school website. Please enable JavaScript in your browser.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

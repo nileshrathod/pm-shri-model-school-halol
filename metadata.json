@@ -1,0 +1,6 @@
+{
+  "name": "PM SHRI Model School Halol",
+  "description": "Official bilingual (English & Gujarati) static website and content management interface for PM SHRI Model School, Halol, Panchmahal, Gujarat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

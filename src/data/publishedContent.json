@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-04",
+  "schoolInfo": {
+    "schoolName": {
+      "en": "PM SHRI Model School, Halol",
+      "gu": "પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ"
+    },
+    "tagline": {
+      "en": "Government Co-Educational Upper Primary, Secondary & Higher Secondary School",
+      "gu": "સરકારી સહ-શૈક્ષણિક ઉચ્ચ પ્રાથમિક, માધ્યમિક અને ઉચ્ચતર માધ્યમિક શાળા"
+    },
+    "udiseCode": "24170308307",
+    "establishedYear": "2014",
+    "category": {
+      "en": "Government Co-Educational School (PM SHRI Exemplar)",
+      "gu": "સરકારી સહ-શૈક્ષણિક શાળા (પીએમ શ્રી યોજના)"
+    },
+    "classesTaught": {
+      "en": "Classes 6 to 12",
+      "gu": "ધોરણ ૬ થી ૧૨"
+    },
+    "mediumOfInstruction": {
+      "en": "Gujarati Medium",
+      "gu": "ગુજરાતી માધ્યમ"
+    },
+    "locationSummary": {
+      "en": "Pratappura, Halol, District Panchmahal, Gujarat",
+      "gu": "પ્રતાપપુરા, તા. હાલોલ, જિ. પંચમહાલ, ગુજરાત"
+    },
+    "logoText": "MSH",
+    "logoImage": "",
+    "aboutIntro": {
+      "en": "Established in 2014 in Pratappura, Halol (District Panchmahal, Gujarat), Model School Halol is a government co-educational institution serving students from Class 6 to Class 12. Designated under the Government of India's PM SHRI (PM Schools for Rising India) initiative, the school fosters holistic, equitable, and joyful learning aligned with the National Education Policy (NEP) 2020.",
+      "gu": "વર્ષ ૨૦૧૪માં પ્રતાપપુરા, હાલોલ (જિ. પંચમહાલ, ગુજરાત) ખાતે સ્થપાયેલ મોડેલ સ્કૂલ, હાલોલ ધોરણ ૬ થી ૧૨ સુધીનું શિક્ષણ આપતી સરકારી સહ-શૈક્ષણિક શાળા છે. ભારત સરકારની પીએમ શ્રી (PM SHRI) યોજના અંતર્ગત પસંદગી પામેલ આ શાળા રાષ્ટ્રીય શિક્ષણ નીતિ (NEP 2020) મુજબ સર્વાંગી અને ગુણવત્તાયુક્ત શિક્ષણ માટે પ્રતિબદ્ધ છે."
+    },
+    "vision": {
+      "en": "To nurture curious, confident, and socially responsible young citizens in Panchmahal through accessible, technology-enabled, and value-based public education.",
+      "gu": "પંચમહાલ વિસ્તારના વિદ્યાર્થીઓને સુલભ, ટેકનોલોજી-સજ્જ અને મૂલ્યનિષ્ઠ સરકારી શિક્ષણ દ્વારા જિજ્ઞાસુ, આત્મવિશ્વાસુ અને જવાબદાર નાગરિક બનાવવા."
+    },
+    "mission": {
+      "en": "To deliver NEP 2020-aligned foundational, scientific, and experiential learning across Classes 6 to 12 while strengthening laboratories, digital literacy, sports, and environmental stewardship.",
+      "gu": "ધોરણ ૬ થી ૧૨ માં NEP 2020 મુજબ પ્રયોગાત્મક, વૈજ્ઞાનિક અને વ્યવહારુ શિક્ષણ પૂરું પાડવું તેમજ પ્રયોગશાળા, ડિજિટલ શિક્ષણ, રમતગમત અને પર્યાવરણ જાગૃતિને પ્રોત્સાહન આપવું."
+    },
+    "pmShriOverview": {
+      "en": "As a PM SHRI (PM Schools for Rising India) designated campus, Model School Halol serves as an exemplar public school demonstrating NEP 2020 practices—focusing on experiential pedagogy, smart classrooms, STEM laboratories, green school practices, and inclusive student support.",
+      "gu": "પીએમ શ્રી (PM Schools for Rising India) શાળા તરીકે મોડેલ સ્કૂલ, હાલોલ રાષ્ટ્રીય શિક્ષણ નીતિ ૨૦૨૦ ના અમલીકરણ માટે આદર્શ શાળા તરીકે કાર્ય કરે છે, જેમાં પ્રયોગાત્મક શિક્ષણ, સ્માર્ટ વર્ગખંડો, વિજ્ઞાન પ્રયોગશાળા, હરિત પરિસર અને સર્વસમાવેશી શિક્ષણ પર ભાર મૂકવામાં આવે છે."
+    },
+    "principalName": {
+      "en": "[Principal Name — Edit in Admin]",
+      "gu": "[આચાર્યશ્રીનું નામ — એડમિનમાંથી ઉમેરો]"
+    },
+    "principalDesignation": {
+      "en": "Principal, PM SHRI Model School Halol",
+      "gu": "આચાર્યશ્રી, પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ"
+    },
+    "principalMessage": {
+      "en": "Editable placeholder: Add the Principal's verified welcome message for parents, students, and alumni here through the Admin Panel under School Information.",
+      "gu": "સંપાદનયોગ્ય સ્થાન: શાળાના આચાર્યશ્રીનો વાલીઓ, વિદ્યાર્થીઓ અને પૂર્વ વિદ્યાર્થીઓ માટેનો સત્તાવાર સંદેશ એડમિન પેનલના 'શાળાની માહિતી' વિભાગમાંથી ઉમેરો."
+    },
+    "leadershipNote": {
+      "en": "Operated under the Department of Education, Government of Gujarat, with School Management Committee (SMC) and faculty coordination. Staff rosters and committee members can be updated via Admin.",
+      "gu": "ગુજરાત સરકારના શિક્ષણ વિભાગ હેઠળ શાળા વ્યવસ્થાપન સમિતિ (SMC) અને શિક્ષકગણના સહયોગથી સંચાલિત. શિક્ષકો અને સમિતિની વિગતો એડમિન પેનલમાંથી અપડેટ કરી શકાય છે."
+    },
+    "academicsOverview": {
+      "en": "Instruction follows Gujarat State Education Board curriculum in Gujarati medium from Class 6 through Class 12, integrating bilingual academic terminology, project-based learning, and continuous assessment.",
+      "gu": "શાળામાં ધોરણ ૬ થી ૧૨ સુધી ગુજરાત રાજ્ય શાળા પાઠ્યપુસ્તક અને શિક્ષણ બોર્ડ મુજબ ગુજરાતી માધ્યમમાં શિક્ષણ આપવામાં આવે છે, જેમાં પ્રોજેક્ટ આધારિત શિક્ષણ અને સતત મૂલ્યાંકનનો સમાવેશ થાય છે."
+    },
+    "admissionsOverview": {
+      "en": "Admissions for Classes 6 to 12 follow Government of Gujarat Education Department norms and academic calendar schedules. Parents may verify eligibility and required documentation at the school office.",
+      "gu": "ધોરણ ૬ થી ૧૨ માટે પ્રવેશ પ્રક્રિયા ગુજરાત સરકારના શિક્ષણ વિભાગના નિયમો અને શૈક્ષણિક કેલેન્ડર મુજબ થાય છે. વાલીઓ શાળા કાર્યાલય ખાતેથી પ્રવેશ પાત્રતા અને જરૂરી દસ્તાવેજોની ચકાસણી કરી શકે છે."
+    },
+    "admissionsChecklist": [
+      {
+        "en": "Previous class School Leaving Certificate (LC) / Transfer Certificate as applicable",
+        "gu": "અગાઉની શાળાનું શાળા છોડ્યાનું પ્રમાણપત્ર (L.C.)"
+      },
+      {
+        "en": "Previous academic year marksheet / progress report",
+        "gu": "અગાઉના ધોરણની ગુણપત્રક / પ્રગતિ પત્રક"
+      },
+      {
+        "en": "Birth certificate and Aadhaar / student identification copy per state norms",
+        "gu": "જન્મ તારીખનો દાખલો અને સરકારી નિયમ મુજબ ઓળખપત્રની નકલ"
+      },
+      {
+        "en": "Passport-size photographs and bank passbook details for government scholarship schemes",
+        "gu": "પાસપોર્ટ સાઇઝના ફોટોગ્રાફ્સ અને સરકારી શિષ્યવૃત્તિ માટે બેંક પાસબુકની વિગત"
+      }
+    ],
+    "infrastructureOverview": {
+      "en": "Our campus in Pratappura supports smart classroom instruction, dedicated laboratory space, reading library access, and outdoor athletics facilities. Update specific facility counts and descriptions in Admin.",
+      "gu": "પ્રતાપપુરા સ્થિત અમારું પરિસર સ્માર્ટ વર્ગખંડો, પ્રયોગશાળા, પુસ્તકાલય અને રમતગમતના મેદાનની સુવિધા ધરાવે છે. ચોક્કસ સુવિધાઓની વિગત એડમિનમાંથી અપડેટ કરી શકાય છે."
+    },
+    "studentActivitiesOverview": {
+      "en": "Students participate in science exhibitions, Kala Mahotsav / cultural events, Khel Mahakumbh sports, Eco-Club green drives, and national day celebrations throughout the academic year.",
+      "gu": "વિદ્યાર્થીઓ સમગ્ર શૈક્ષણિક વર્ષ દરમિયાન વિજ્ઞાન પ્રદર્શન, કલા મહોત્સવ, ખેલ મહાકુંભ, ઇકો-ક્લબ અને રાષ્ટ્રીય પર્વોની ઉજવણીમાં ઉત્સાહપૂર્વક ભાગ લે છે."
+    },
+    "academicStreams": [
+      {
+        "id": "upper-primary",
+        "title": {
+          "en": "Upper Primary Section",
+          "gu": "ઉચ્ચ પ્રાથમિક વિભાગ"
+        },
+        "grades": {
+          "en": "Classes 6 to 8",
+          "gu": "ધોરણ ૬ થી ૮"
+        },
+        "description": {
+          "en": "Strong foundation in Gujarati, Mathematics, Science, Social Science, English, and activity-based NEP 2020 modules.",
+          "gu": "ગુજરાતી, ગણિત, વિજ્ઞાન, સામાજિક વિજ્ઞાન, અંગ્રેજી અને NEP 2020 મુજબ પ્રવૃત્તિલક્ષી શિક્ષણનો મજબૂત પાયો."
+        }
+      },
+      {
+        "id": "secondary",
+        "title": {
+          "en": "Secondary Section",
+          "gu": "માધ્યમિક વિભાગ"
+        },
+        "grades": {
+          "en": "Classes 9 to 10",
+          "gu": "ધોરણ ૯ થી ૧૦"
+        },
+        "description": {
+          "en": "GSEB Secondary board preparation supported by laboratory experiments, practice assessments, and career orientation.",
+          "gu": "પ્રયોગશાળાના પ્રયોગો, નિયમિત મૂલ્યાંકન અને કારકિર્દી માર્ગદર્શન સાથે GSEB બોર્ડ પરીક્ષાની તૈયારી."
+        }
+      },
+      {
+        "id": "higher-secondary",
+        "title": {
+          "en": "Higher Secondary Section",
+          "gu": "ઉચ્ચતર માધ્યમિક વિભાગ"
+        },
+        "grades": {
+          "en": "Classes 11 to 12",
+          "gu": "ધોરણ ૧૧ થી ૧૨"
+        },
+        "description": {
+          "en": "Senior secondary coursework preparing students for board examinations, higher education, and competitive pathways. (Edit stream specifics in Admin.)",
+          "gu": "બોર્ડ પરીક્ષાઓ, ઉચ્ચ અભ્યાસ અને સ્પર્ધાત્મક ક્ષેત્રો માટે વિદ્યાર્થીઓને સજ્જ કરતું શિક્ષણ. (પ્રવાહની વિગત એડમિનમાં સુધારો.)"
+        }
+      }
+    ],
+    "facilities": [
+      {
+        "id": "fac-smart-class",
+        "title": {
+          "en": "Smart & Digital Classrooms",
+          "gu": "સ્માર્ટ અને ડિજિટલ વર્ગખંડો"
+        },
+        "description": {
+          "en": "Interactive visual teaching aids supporting bilingual conceptual clarity across grades.",
+          "gu": "દ્રશ્ય-શ્રાવ્ય ડિજિટલ સાધનો દ્વારા સરળ અને અસરકારક વર્ગખંડ શિક્ષણ."
+        },
+        "image": "asset:classroom-smart"
+      },
+      {
+        "id": "fac-science-lab",
+        "title": {
+          "en": "Science & STEM Laboratory",
+          "gu": "વિજ્ઞાન અને STEM પ્રયોગશાળા"
+        },
+        "description": {
+          "en": "Hands-on experimental setup for Physics, Chemistry, Biology, and science fair models.",
+          "gu": "ભૌતિક, રસાયણ અને જીવવિજ્ઞાનના પ્રયોગો તથા વિજ્ઞાન મેળાના મોડેલ્સ માટે સુવિધા."
+        },
+        "image": "asset:science-lab"
+      },
+      {
+        "id": "fac-library",
+        "title": {
+          "en": "School Library & Reading Hall",
+          "gu": "શાળા પુસ્તકાલય અને વાંચન ખંડ"
+        },
+        "description": {
+          "en": "Curated collection of Gujarati literature, reference textbooks, and competitive exam guides.",
+          "gu": "ગુજરાતી સાહિત્ય, સંદર્ભ પુસ્તકો અને સ્પર્ધાત્મક પરીક્ષાની પુસ્તકોનો સંગ્રહ."
+        },
+        "image": "asset:library-hall"
+      },
+      {
+        "id": "fac-sports",
+        "title": {
+          "en": "Playground & Athletics Track",
+          "gu": "રમતગમતનું મેદાન અને ટ્રેક"
+        },
+        "description": {
+          "en": "Open campus ground for morning assembly, athletics, and Khel Mahakumbh training.",
+          "gu": "પ્રાર્થના સભા, એથ્લેટિક્સ અને ખેલ મહાકુંભની તૈયારી માટે વિશાળ મેદાન."
+        },
+        "image": "asset:sports-ground"
+      }
+    ]
+  },
+  "theme": {
+    "preset": "school-classic",
+    "primaryColor": "#1E3A8A",
+    "secondaryColor": "#0F172A",
+    "accentColor": "#B45309",
+    "backgroundColor": "#FAF9F6",
+    "textColor": "#1C1917",
+    "headerStyle": "solid",
+    "footerStyle": "dark-slate",
+    "buttonStyle": "rounded",
+    "cardStyle": "bordered",
+    "surfaceBorderColor": "#E5E0D8"
+  },
+  "homepage": {
+    "heroKicker": {
+      "en": "UDISE 24170308307 · Pratappura, Halol, Panchmahal · Est. 2014",
+      "gu": "UDISE 24170308307 · પ્રતાપપુરા, હાલોલ, પંચમહાલ · સ્થાપના ૨૦૧૪"
+    },
+    "heroTitle": {
+      "en": "PM SHRI Model School, Halol",
+      "gu": "પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ"
+    },
+    "heroSubtitle": {
+      "en": "Empowering students from Classes 6 to 12 in Panchmahal through NEP 2020 experiential education, scientific curiosity, and strong cultural roots.",
+      "gu": "પંચમહાલના ધોરણ ૬ થી ૧૨ ના વિદ્યાર્થીઓને NEP 2020 મુજબ પ્રયોગાત્મક શિક્ષણ, વૈજ્ઞાનિક અભિગમ અને સંસ્કારોથી સજ્જ કરતી સરકારી શાળા."
+    },
+    "heroImage": "asset:campus-hero",
+    "primaryCtaLabel": {
+      "en": "Explore Our School",
+      "gu": "શાળા પરિચય જુઓ"
+    },
+    "secondaryCtaLabel": {
+      "en": "Watch School Videos",
+      "gu": "શાળાના વિડિયો જુઓ"
+    },
+    "aboutSectionHeading": {
+      "en": "A Public Exemplar Institution for Halol & Panchmahal",
+      "gu": "હાલોલ અને પંચમહાલની આદર્શ સરકારી શૈક્ષણિક સંસ્થા"
+    },
+    "featuredQuote": {
+      "en": "Education must build both capability of mind and character of heart—preparing every learner to serve their community with dignity.",
+      "gu": "શિક્ષણનો હેતુ વિદ્યાર્થીમાં બૌદ્ધિક ક્ષમતા સાથે ચારિત્ર્ય ઘડતર કરવાનો છે, જેથી તે સમાજમાં ગૌરવપૂર્વક યોગદાન આપી શકે."
+    },
+    "showAnnouncements": true,
+    "showAcademics": true,
+    "showAchievements": true,
+    "showNews": true,
+    "showEvents": true,
+    "showGallery": true,
+    "showVideos": true
+  },
+  "navigation": [
+    {
+      "id": "nav-home",
+      "label": { "en": "Home", "gu": "મુખ્ય પૃષ્ઠ" },
+      "path": "/",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "nav-about",
+      "label": { "en": "About", "gu": "શાળા પરિચય" },
+      "path": "/about",
+      "enabled": true,
+      "order": 2,
+      "children": [
+        { "id": "sub-about", "label": { "en": "About & Vision", "gu": "પરિચય અને ધ્યેય" }, "path": "/about", "enabled": true },
+        { "id": "sub-academics", "label": { "en": "Academics & Admissions", "gu": "શૈક્ષણિક અને પ્રવેશ" }, "path": "/academics", "enabled": true }
+      ]
+    },
+    {
+      "id": "nav-news",
+      "label": { "en": "News", "gu": "સમાચાર" },
+      "path": "/news",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "nav-campus",
+      "label": { "en": "Campus", "gu": "પરિસર" },
+      "path": "/gallery",
+      "enabled": true,
+      "order": 4,
+      "children": [
+        { "id": "sub-gallery", "label": { "en": "Photo Gallery", "gu": "ફોટો ગેલેરી" }, "path": "/gallery", "enabled": true },
+        { "id": "sub-videos", "label": { "en": "School Videos", "gu": "શાળા વિડિયો" }, "path": "/videos", "enabled": true },
+        { "id": "sub-events", "label": { "en": "Events Calendar", "gu": "કાર્યક્રમ કેલેન્ડર" }, "path": "/events", "enabled": true },
+        { "id": "sub-achievements", "label": { "en": "Achievements", "gu": "સિદ્ધિઓ" }, "path": "/achievements", "enabled": true }
+      ]
+    },
+    {
+      "id": "nav-documents",
+      "label": { "en": "Documents", "gu": "દસ્તાવેજો" },
+      "path": "/documents",
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": "nav-contact",
+      "label": { "en": "Contact", "gu": "સંપર્ક" },
+      "path": "/contact",
+      "enabled": true,
+      "order": 6
+    }
+  ],
+  "news": [
+    {
+      "id": "news-pm-shri-framework",
+      "slug": "pm-shri-nep-2020-exemplar-overview",
+      "title": {
+        "en": "PM SHRI Model School Halol: Strengthening NEP 2020 Experiential Learning",
+        "gu": "પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ: NEP 2020 મુજબ પ્રયોગાત્મક શિક્ષણનું સુદ્રઢીકરણ"
+      },
+      "summary": {
+        "en": "Overview of our school's ongoing transition toward NEP 2020 competencies, smart classrooms, and bilingual academic resources for Classes 6 to 12.",
+        "gu": "ધોરણ ૬ થી ૧૨ ના વિદ્યાર્થીઓ માટે NEP 2020 આધારિત શિક્ષણ, સ્માર્ટ વર્ગખંડો અને દ્વિભાષી શૈક્ષણિક સંસાધનોની ઝાંખી."
+      },
+      "content": {
+        "en": "PM SHRI Model School, Halol (UDISE: 24170308307) continues to advance student-centered learning for upper primary, secondary, and higher secondary students in Panchmahal district.\n\nUnder the PM SHRI framework, priority focus areas include inquiry-based science instruction, digital literacy, library reading hours, and eco-conscious campus activities.\n\n[Editable Article Template: School administrators can update this dispatch with current term updates, photographs, and PDF attachments from the News & Articles section in Admin.]",
+        "gu": "પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ (UDISE: 24170308307) પંચમહાલ જિલ્લાના ઉચ્ચ પ્રાથમિક, માધ્યમિક અને ઉચ્ચતર માધ્યમિક વિદ્યાર્થીઓ માટે વિદ્યાર્થી-કેન્દ્રિત શિક્ષણને આગળ વધારી રહી છે.\n\nપીએમ શ્રી માળખા હેઠળ પ્રયોગશાળા શિક્ષણ, ડિજિટલ સાક્ષરતા, પુસ્તકાલય વાંચન અને પર્યાવરણલક્ષી પ્રવૃત્તિઓ પર વિશેષ ધ્યાન આપવામાં આવે છે.\n\n[સંપાદનયોગ્ય નમૂનો: શાળાના એડમિન વિભાગમાંથી નવા શૈક્ષણિક સમાચાર, ફોટોગ્રાફ્સ અને પરિપત્રો અહીં ઉમેરી શકાય છે.]"
+      },
+      "category": "school-news",
+      "date": "2026-12-01",
+      "image": "asset:campus-hero",
+      "attachmentUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 1,
+      "author": {
+        "en": "School Editorial Desk",
+        "gu": "શાળા સમાચાર વિભાગ"
+      }
+    },
+    {
+      "id": "news-stem-lab-template",
+      "slug": "practical-science-and-stem-sessions",
+      "title": {
+        "en": "Hands-On Science & STEM Learning Sessions for Secondary Classes",
+        "gu": "માધ્યમિક વર્ગો માટે પ્રાયોગિક વિજ્ઞાન અને STEM શિક્ષણ સત્રો"
+      },
+      "summary": {
+        "en": "Encouraging observation, measurement, and scientific inquiry through structured laboratory sessions and model preparation.",
+        "gu": "નિયમિત પ્રયોગશાળા સત્રો અને વિજ્ઞાન મોડેલ નિર્માણ દ્વારા વિદ્યાર્થીઓમાં અવલોકન અને વૈજ્ઞાનિક જિજ્ઞાસાનો વિકાસ."
+      },
+      "content": {
+        "en": "Laboratory learning helps students connect textbook principles with real-world observation. Secondary students regularly engage with microscopes, optical instruments, and basic circuit demonstrations.\n\n[Editable Template: Replace with specific date-stamped reports from school science fairs or lab activities via the Admin Panel.]",
+        "gu": "પ્રયોગશાળા શિક્ષણ વિદ્યાર્થીઓને પાઠ્યપુસ્તકના સિદ્ધાંતોને પ્રત્યક્ષ અવલોકન સાથે જોડવામાં મદદ કરે છે.\n\n[સંપાદનયોગ્ય નમૂનો: શાળાના વિજ્ઞાન મેળા અથવા પ્રયોગશાળા પ્રવૃત્તિના અહેવાલો એડમિન પેનલમાંથી ઉમેરો.]"
+      },
+      "category": "academic-activities",
+      "date": "2026-11-22",
+      "image": "asset:science-lab",
+      "attachmentUrl": "",
+      "featured": false,
+      "published": true,
+      "order": 2,
+      "author": {
+        "en": "Science Department",
+        "gu": "વિજ્ઞાન વિભાગ"
+      }
+    },
+    {
+      "id": "news-admissions-template",
+      "slug": "admissions-information-notice-template",
+      "title": {
+        "en": "Admissions Guidance & Document Verification Schedule (Template)",
+        "gu": "પ્રવેશ માર્ગદર્શન અને દસ્તાવેજ ચકાસણી સમયપત્રક (નમૂનો)"
+      },
+      "summary": {
+        "en": "Editable notice template for publishing official admission dates, seat availability, and document verification timelines for Classes 6–12.",
+        "gu": "ધોરણ ૬ થી ૧૨ માટે સત્તાવાર પ્રવેશ તારીખો અને દસ્તાવેજ ચકાસણીની વિગતો પ્રકાશિત કરવા માટે સંપાદનયોગ્ય સૂચના."
+      },
+      "content": {
+        "en": "Parents seeking admission for their wards in Classes 6 to 12 at PM SHRI Model School Halol are advised to consult official Gujarat Education Department notifications and visit the school office during working hours.\n\n[Editable Template: Update exact admission dates and attach the official admission form PDF in Admin -> PDF & Documents.]",
+        "gu": "પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલમાં ધોરણ ૬ થી ૧૨ માં પ્રવેશ ઇચ્છુક વાલીઓએ ગુજરાત શિક્ષણ વિભાગની સૂચનાઓ મુજબ શાળા કાર્યાલયનો સંપર્ક કરવો.\n\n[સંપાદનયોગ્ય નમૂનો: એડમિન પેનલમાંથી ચોક્કસ તારીખો અને પ્રવેશ ફોર્મ PDF ઉમેરો.]"
+      },
+      "category": "admissions",
+      "date": "2026-11-15",
+      "image": "asset:classroom-smart",
+      "attachmentUrl": "",
+      "featured": false,
+      "published": true,
+      "order": 3,
+      "author": {
+        "en": "Admissions Office",
+        "gu": "પ્રવેશ સમિતિ"
+      }
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-welcome-portal",
+      "title": {
+        "en": "Official Bilingual Digital Portal Live for Parents & Students",
+        "gu": "વાલીઓ અને વિદ્યાર્થીઓ માટે શાળાનું દ્વિભાષી ડિજિટલ પોર્ટલ"
+      },
+      "content": {
+        "en": "Explore school updates, academic information, event schedules, and official links in both English and Gujarati.",
+        "gu": "શાળાની માહિતી, શૈક્ષણિક વિગતો, કાર્યક્રમો અને સત્તાવાર લિંક્સ અંગ્રેજી તથા ગુજરાતી બંને ભાષામાં જુઓ."
+      },
+      "category": "general-notices",
+      "date": "2026-12-04",
+      "attachmentUrl": "",
+      "urgent": true,
+      "published": true,
+      "order": 1
+    },
+    {
+      "id": "ann-exam-schedule-placeholder",
+      "title": {
+        "en": "[Template] Term Examination Timetable & Guidelines Notice",
+        "gu": "[નમૂનો] સત્રાંત પરીક્ષા સમયપત્રક અને માર્ગદર્શક સૂચના"
+      },
+      "content": {
+        "en": "Replace this notice with the verified GSEB or school examination circular PDF before publishing to students.",
+        "gu": "વિદ્યાર્થીઓને પ્રકાશિત કરતા પહેલા આ સૂચનાને સત્તાવાર પરીક્ષા પરિપત્ર PDF સાથે અપડેટ કરો."
+      },
+      "category": "exams-results",
+      "date": "2026-11-28",
+      "attachmentUrl": "",
+      "urgent": false,
+      "published": true,
+      "order": 2
+    },
+    {
+      "id": "ann-ptm-placeholder",
+      "title": {
+        "en": "[Template] Parent-Teacher Meeting Notice",
+        "gu": "[નમૂનો] વાલી-શિક્ષક બેઠક અંગેની સૂચના"
+      },
+      "content": {
+        "en": "Update date, classroom timings, and class teacher schedule via Admin -> Announcements & Notices.",
+        "gu": "તારીખ અને સમયની વિગત એડમિનના 'જાહેરાતો અને સૂચનાઓ' વિભાગમાંથી સુધારો."
+      },
+      "category": "general-notices",
+      "date": "2026-11-20",
+      "attachmentUrl": "",
+      "urgent": false,
+      "published": true,
+      "order": 3
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-science-exhibition-template",
+      "title": {
+        "en": "[Template] School Science & Innovation Exhibition",
+        "gu": "[નમૂનો] શાળા વિજ્ઞાન અને નવીનતા પ્રદર્શન"
+      },
+      "description": {
+        "en": "Student science models and STEM demonstrations for Classes 6–12. Update final date and timings in Admin.",
+        "gu": "ધોરણ ૬ થી ૧૨ ના વિદ્યાર્થીઓના વિજ્ઞાન મોડેલ્સનું પ્રદર્શન. ચોક્કસ તારીખ એડમિનમાંથી અપડેટ કરો."
+      },
+      "category": "educational-activity",
+      "date": "2027-01-18",
+      "time": "09:30 AM – 01:30 PM",
+      "location": {
+        "en": "Science Block & Courtyard, Pratappura Campus",
+        "gu": "વિજ્ઞાન વિભાગ અને પ્રાંગણ, પ્રતાપપુરા પરિસર"
+      },
+      "image": "asset:science-lab",
+      "attachmentUrl": "",
+      "published": true
+    },
+    {
+      "id": "evt-republic-day",
+      "title": {
+        "en": "Republic Day Flag Hoisting & Cultural Program",
+        "gu": "પ્રજાસત્તાક દિન ધ્વજવંદન અને સાંસ્કૃતિક કાર્યક્રમ"
+      },
+      "description": {
+        "en": "Annual Republic Day celebration featuring flag hoisting, patriotic songs, and student march past.",
+        "gu": "ધ્વજવંદન, દેશભક્તિ ગીતો અને વિદ્યાર્થી પરેડ સાથે પ્રજાસત્તાક દિનની ઉજવણી."
+      },
+      "category": "celebration",
+      "date": "2027-01-26",
+      "time": "08:00 AM",
+      "location": {
+        "en": "Main Assembly Ground",
+        "gu": "મુખ્ય પ્રાર્થના મેદાન"
+      },
+      "image": "asset:campus-hero",
+      "attachmentUrl": "",
+      "published": true
+    },
+    {
+      "id": "evt-sports-meet-template",
+      "title": {
+        "en": "[Template] Annual Sports & Athletics Day",
+        "gu": "[નમૂનો] વાર્ષિક રમતગમત અને એથ્લેટિક્સ મહોત્સવ"
+      },
+      "description": {
+        "en": "Track and field events, team games, and house competitions. Edit exact schedule in Admin.",
+        "gu": "દોડ, કૂદ અને સામૂહિક રમતોની સ્પર્ધાઓ. ચોક્કસ સમયપત્રક એડમિનમાંથી સુધારો."
+      },
+      "category": "school-function",
+      "date": "2026-10-12",
+      "time": "08:30 AM – 03:00 PM",
+      "location": {
+        "en": "School Sports Ground",
+        "gu": "શાળા રમતગમત મેદાન"
+      },
+      "image": "asset:sports-ground",
+      "attachmentUrl": "",
+      "published": true
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-channel-featured",
+      "youtubeUrl": "https://www.youtube.com/@modelschool2089",
+      "videoId": "",
+      "title": {
+        "en": "Official YouTube Channel: @modelschool2089",
+        "gu": "સત્તાવાર YouTube ચેનલ: @modelschool2089"
+      },
+      "description": {
+        "en": "Paste a specific video URL from https://www.youtube.com/@modelschool2089 in Admin -> YouTube Video Management to embed the player directly on this page.",
+        "gu": "આ વિભાગમાં વિડિયો પ્લેયર બતાવવા માટે એડમિન પેનલના 'યુટ્યુબ વિડિયો સંચાલન' માં https://www.youtube.com/@modelschool2089 ની ચોક્કસ વિડિયો લિંક ઉમેરો."
+      },
+      "category": "campus-life",
+      "date": "2026-12-01",
+      "featured": true,
+      "published": true,
+      "order": 1
+    }
+  ],
+  "galleryAlbums": [
+    {
+      "id": "album-campus",
+      "title": {
+        "en": "Campus & Infrastructure",
+        "gu": "શાળા પરિસર અને સુવિધાઓ"
+      },
+      "description": {
+        "en": "Illustrative campus photographs. Replace with authorized school photographs via Admin -> Gallery & Albums.",
+        "gu": "શાળા પરિસરની પ્રતીકાત્મક તસવીરો. એડમિનમાંથી અધિકૃત શાળાના ફોટોગ્રાફ્સ સાથે બદલી શકાય છે."
+      },
+      "category": "campus",
+      "coverImage": "asset:campus-hero",
+      "order": 1
+    },
+    {
+      "id": "album-learning",
+      "title": {
+        "en": "Classrooms, Labs & Sports",
+        "gu": "વર્ગખંડ, પ્રયોગશાળા અને રમતગમત"
+      },
+      "description": {
+        "en": "Academic learning spaces, library hall, and playground activities.",
+        "gu": "શૈક્ષણિક વર્ગખંડો, પુસ્તકાલય અને રમતગમત પ્રવૃત્તિઓ."
+      },
+      "category": "classroom",
+      "coverImage": "asset:classroom-smart",
+      "order": 2
+    }
+  ],
+  "galleryPhotos": [
+    {
+      "id": "photo-campus-1",
+      "albumId": "album-campus",
+      "title": {
+        "en": "Main School Building & Courtyard",
+        "gu": "મુખ્ય શાળા ભવન અને પ્રાંગણ"
+      },
+      "caption": {
+        "en": "Illustrative campus view — replace with authorized photograph of Pratappura campus in Admin.",
+        "gu": "પ્રતીકાત્મક પરિસર દૃશ્ય — એડમિનમાંથી પ્રતાપપુરા પરિસરની સત્તાવાર તસવીર મૂકો."
+      },
+      "alt": {
+        "en": "School building exterior and shaded courtyard",
+        "gu": "શાળાના મુખ્ય ભવન અને પ્રાંગણનું દૃશ્ય"
+      },
+      "category": "campus",
+      "imageUrl": "asset:campus-hero",
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": "photo-classroom-1",
+      "albumId": "album-learning",
+      "title": {
+        "en": "Smart Classroom Instruction",
+        "gu": "સ્માર્ટ વર્ગખંડ શિક્ષણ"
+      },
+      "caption": {
+        "en": "Digital board-assisted classroom learning environment.",
+        "gu": "ડિજિટલ બોર્ડ સાથે વર્ગખંડ શિક્ષણ વ્યવસ્થા."
+      },
+      "alt": {
+        "en": "Students seated in a bright smart classroom",
+        "gu": "પ્રકાશિત સ્માર્ટ વર્ગખંડમાં અભ્યાસ કરતા વિદ્યાર્થીઓ"
+      },
+      "category": "classroom",
+      "imageUrl": "asset:classroom-smart",
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "photo-lab-1",
+      "albumId": "album-learning",
+      "title": {
+        "en": "Science & STEM Laboratory",
+        "gu": "વિજ્ઞાન અને STEM પ્રયોગશાળા"
+      },
+      "caption": {
+        "en": "Hands-on laboratory apparatus and microscope sessions.",
+        "gu": "માઇક્રોસ્કોપ અને વિજ્ઞાન સાધનો સાથે પ્રયોગશાળા."
+      },
+      "alt": {
+        "en": "Secondary school science laboratory benches",
+        "gu": "શાળાની વિજ્ઞાન પ્રયોગશાળા"
+      },
+      "category": "science",
+      "imageUrl": "asset:science-lab",
+      "featured": true,
+      "order": 3
+    },
+    {
+      "id": "photo-library-1",
+      "albumId": "album-campus",
+      "title": {
+        "en": "Library Reading Room",
+        "gu": "પુસ્તકાલય વાંચન ખંડ"
+      },
+      "caption": {
+        "en": "Quiet study space and bilingual book collection.",
+        "gu": "શાંત વાંચન અને પુસ્તક સંગ્રહ ખંડ."
+      },
+      "alt": {
+        "en": "School library shelves and study tables",
+        "gu": "શાળાનું પુસ્તકાલય અને વાંચન ટેબલ"
+      },
+      "category": "campus",
+      "imageUrl": "asset:library-hall",
+      "featured": true,
+      "order": 4
+    },
+    {
+      "id": "photo-sports-1",
+      "albumId": "album-learning",
+      "title": {
+        "en": "Athletics Track & Sports Field",
+        "gu": "એથ્લેટિક્સ ટ્રેક અને રમતગમત મેદાન"
+      },
+      "caption": {
+        "en": "Outdoor track and physical education ground.",
+        "gu": "રમતગમત અને શારીરિક શિક્ષણ માટેનું મેદાન."
+      },
+      "alt": {
+        "en": "Green school sports ground and running track",
+        "gu": "શાળાનું લીલુંછમ રમતગમત મેદાન અને ટ્રેક"
+      },
+      "category": "sports",
+      "imageUrl": "asset:sports-ground",
+      "featured": false,
+      "order": 5
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-est-2014",
+      "title": {
+        "en": "Establishment of Model School Halol",
+        "gu": "મોડેલ સ્કૂલ, હાલોલની સ્થાપના"
+      },
+      "description": {
+        "en": "Founded in 2014 in Pratappura, Halol (Panchmahal district) to expand quality government secondary and higher secondary education from Class 6 to Class 12.",
+        "gu": "પંચમહાલ જિલ્લાના હાલોલ તાલુકાના પ્રતાપપુરા ખાતે ધોરણ ૬ થી ૧૨ નું ગુણવત્તાયુક્ત સરકારી શિક્ષણ પૂરું પાડવા વર્ષ ૨૦૧૪માં સ્થાપના."
+      },
+      "category": "milestone",
+      "date": "2014-06-01",
+      "honoree": {
+        "en": "Institutional Milestone · UDISE 24170308307",
+        "gu": "સંસ્થાકીય સીમાચિહ્ન · UDISE 24170308307"
+      },
+      "image": "asset:campus-hero",
+      "featured": true,
+      "published": true,
+      "order": 1
+    },
+    {
+      "id": "ach-pm-shri",
+      "title": {
+        "en": "Designation as a PM SHRI Exemplar School",
+        "gu": "પીએમ શ્રી (PM SHRI) આદર્શ શાળા તરીકે પસંદગી"
+      },
+      "description": {
+        "en": "Selected under the Government of India's PM Schools for Rising India (PM SHRI) initiative to showcase NEP 2020 practices, modern classrooms, and holistic learning.",
+        "gu": "ભારત સરકારની પીએમ શ્રી યોજના હેઠળ NEP 2020 ના આદર્શ અમલીકરણ અને આધુનિક શૈક્ષણિક સુવિધાઓ માટે પસંદગી."
+      },
+      "category": "award",
+      "date": "2024-01-01",
+      "honoree": {
+        "en": "PM SHRI Scheme · Government of India",
+        "gu": "પીએમ શ્રી યોજના · ભારત સરકાર"
+      },
+      "image": "asset:classroom-smart",
+      "featured": true,
+      "published": true,
+      "order": 2
+    },
+    {
+      "id": "ach-student-template",
+      "title": {
+        "en": "[Template] Board Merit, Khel Mahakumbh & Alumni Showcase",
+        "gu": "[નમૂનો] બોર્ડ મેરિટ, ખેલ મહાકુંભ અને પૂર્વ વિદ્યાર્થી સિદ્ધિ"
+      },
+      "description": {
+        "en": "Use Admin -> Achievements & Alumni to add verified student board results, district/state sports winners, and alumni profiles with authorized photos.",
+        "gu": "ચકાસાયેલા બોર્ડ પરિણામો, રમતગમત વિજેતાઓ અને પૂર્વ વિદ્યાર્થીઓની વિગતો એડમિનના 'સિદ્ધિઓ' વિભાગમાંથી ઉમેરો."
+      },
+      "category": "academic",
+      "date": "2026-11-01",
+      "honoree": {
+        "en": "Editable Student & Alumni Slot",
+        "gu": "સંપાદનયોગ્ય વિદ્યાર્થી અને પૂર્વ વિદ્યાર્થી વિભાગ"
+      },
+      "image": "asset:library-hall",
+      "featured": true,
+      "published": true,
+      "order": 3
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-admission-form-template",
+      "title": {
+        "en": "[Placeholder] Admission Information & Application Form",
+        "gu": "[નમૂનો] પ્રવેશ માહિતી અને અરજી ફોર્મ"
+      },
+      "description": {
+        "en": "Add the PDF file under public/documents/ and set its relative file path (e.g. documents/admission-form.pdf) in Admin.",
+        "gu": "રિપોઝિટરીના public/documents/ ફોલ્ડરમાં PDF મૂકીને એડમિનમાંથી તેનો પાથ (દા.ત. documents/admission-form.pdf) સેટ કરો."
+      },
+      "category": "admission-forms",
+      "date": "2026-12-01",
+      "fileUrl": "",
+      "fileName": "admission-form-placeholder.pdf",
+      "featured": true,
+      "published": true,
+      "order": 1
+    },
+    {
+      "id": "doc-academic-calendar-template",
+      "title": {
+        "en": "[Placeholder] Annual Academic Calendar",
+        "gu": "[નમૂનો] વાર્ષિક શૈક્ષણિક કેલેન્ડર"
+      },
+      "description": {
+        "en": "Official term dates, examination windows, and school holiday schedule PDF slot.",
+        "gu": "સત્તાવાર સત્ર તારીખો, પરીક્ષા અને રજાઓના સમયપત્રક માટેનું PDF સ્થાન."
+      },
+      "category": "academic-calendars",
+      "date": "2026-11-15",
+      "fileUrl": "",
+      "fileName": "academic-calendar-placeholder.pdf",
+      "featured": true,
+      "published": true,
+      "order": 2
+    },
+    {
+      "id": "doc-circular-template",
+      "title": {
+        "en": "[Placeholder] General School Circulars Archive",
+        "gu": "[નમૂનો] સામાન્ય શાળા પરિપત્રો"
+      },
+      "description": {
+        "en": "Space for Gujarat Education Department and school-level parent circulars.",
+        "gu": "શિક્ષણ વિભાગ અને શાળા કક્ષાના વાલી પરિપત્રો માટેનું સ્થાન."
+      },
+      "category": "school-circulars",
+      "date": "2026-11-10",
+      "fileUrl": "",
+      "fileName": "school-circular-placeholder.pdf",
+      "featured": false,
+      "published": true,
+      "order": 3
+    }
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/modelschool_official25/",
+    "youtube": "https://www.youtube.com/@modelschool2089",
+    "googleReference": "https://share.google/JUvOqdNzbiw9sAFBj",
+    "schoolDirectory": "https://schools.org.in/panch-mahals/24170308307/model-school-halol.html"
+  },
+  "contact": {
+    "address": {
+      "en": "PM SHRI Model School, Halol, Pratappura, Block: Halol, District: Panchmahal, Gujarat, India",
+      "gu": "પીએમ શ્રી મોડેલ સ્કૂલ, હાલોલ, પ્રતાપપુરા, તા. હાલોલ, જિ. પંચમહાલ, ગુજરાત, ભારત"
+    },
+    "phone": "[Official School Phone — Edit in Admin]",
+    "email": "[Official School Email — Edit in Admin]",
+    "officeHours": {
+      "en": "[Verify Official School Timings — Edit in Admin]",
+      "gu": "[સત્તાવાર શાળા સમય — એડમિનમાંથી ઉમેરો]"
+    },
+    "mapLink": "https://share.google/JUvOqdNzbiw9sAFBj",
+    "visitNote": {
+      "en": "This static website does not transmit web contact forms without a backend server. Please use verified telephone, email, or in-person campus office hours once updated by the school administrator.",
+      "gu": "આ સ્ટેટિક વેબસાઇટ બેકએન્ડ સર્વર વગર ઓનલાઈન ફોર્મ સંદેશ મોકલતી નથી. કૃપા કરીને શાળા દ્વારા અપડેટ કરેલ ફોન, ઈમેઈલ અથવા રૂબરૂ કાર્યાલય સમયનો ઉપયોગ કરો."
+    }
+  }
+}
